@@ -1,24 +1,19 @@
 # UMAYVIO
 
-UMAYVIO, 3–18 yaş arasındaki çocuk ve gençler için bilimsel temellere dayanan, güvenli, reklamsız, kişiselleştirilmiş ve abonelik tabanlı bir eğitim teknolojisi ekosistemidir.
+UMAYVIO, 3–18 yaş arasındaki çocuk ve gençlere yönelik, bilimsel temellere dayanan, güvenli, reklamsız, kişiselleştirilmiş ve abonelik tabanlı kapsamlı bir eğitim teknolojisi ekosistemidir.
 
-- **Öncelik:** Android ve iOS telefon/tablet uygulamaları
-- **Sonraki aşamalar:** Windows eğitim platformu, markalı eğitim bilgisayarları
-- **Maskotlar:** Umay (robot, ana maskot), Pamuk (kedi, yardımcı maskot)
+Projenin önceliği Android ve iOS telefon/tablet uygulamalarının geliştirilmesi, ardından Windows eğitim platformuna ve markalı eğitim bilgisayarlarına genişlemektir.
 
-## Temel ilkeler
+Yaşa ve beceriye göre gelişen eğitim müfredatı, öğretici oyunlar, özgün masallar, ninniler, teknoloji ve kodlama eğitimi, yapay zekâ okuryazarlığı, akıllı öğrenme motoru, zorunlu ekran süresi sınırları, ebeveyn kontrolü, gelişim raporları, güvenli abonelik sistemi ve merkezi içerik yönetimi oluşturulacaktır.
 
-Bilimsel doğruluk, çocuk güvenliği, veri gizliliği, pedagojik uygunluk, profesyonel tasarım, modüler mimari, performans, erişilebilirlik, sürdürülebilirlik ve otomatik testler.
+Ana maskot Umay isimli robot, yardımcı maskot Pamuk isimli kedidir.
 
-## Çalışma kuralları
+Bu proje geçici bir prototip değil, uzun yıllar geliştirilecek ticari bir üründür. Bilimsel doğruluk, çocuk güvenliği, veri gizliliği, pedagojik uygunluk, profesyonel tasarım, modüler mimari, performans, erişilebilirlik, sürdürülebilirlik ve otomatik testler temel önceliklerdir.
 
-- Bu depo projenin tek kaynak kod deposudur; ChatGPT, Claude ve diğer araçlar aynı depo ve `docs/` belgeleri üzerinden çalışır.
-- Onaylanan kararlar `docs/kararlar/` altında numaralı kayıt olarak tutulur ve korunur.
-- Doğrulanmamış (test edilmemiş, gözden geçirilmemiş) iş tamamlanmış sayılmaz.
-- Her değişiklik bir dal ve pull request üzerinden gelir; `main` doğrudan değiştirilmez.
+ChatGPT, Claude ve diğer geliştirme araçları ortak proje belgeleri ve tek bir kaynak kod deposu üzerinden koordineli çalışacaktır.
 
-## Durum
+Proje sıfırdan başlayarak araştırma, planlama, tasarım, geliştirme, test, yayınlama, pazarlama ve sürekli iyileştirme aşamalarının tamamını kapsayacaktır. Onaylanmış kararlar korunacak, doğrulanmamış çalışmalar tamamlanmış kabul edilmeyecek ve tüm geliştirmeler belgelenecektir.
 
-Proje sıfırdan başlıyor. Uygulama kodu henüz yok; ilk adım teknoloji yığını ve mimari kararlarıdır.
+---
 
-Bu depo daha önce `adf-medyaplayer` adlı bir IPTV oynatıcı denemesini barındırıyordu. O kod UMAYVIO ile ilgili olmadığı için kaldırıldı; tam yedeği proje dosyalarında bir git bundle olarak saklanıyor (bkz. [Karar 0001](docs/kararlar/0001-depo-temizligi.md)).
+Onaylanan kararlar [`docs/kararlar/`](docs/kararlar/) altında tutulur.
