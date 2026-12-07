@@ -21,4 +21,4 @@ Bilimsel doğruluk, çocuk güvenliği, veri gizliliği, pedagojik uygunluk, pro
 
 Proje sıfırdan başlıyor. Uygulama kodu henüz yok; ilk adım teknoloji yığını ve mimari kararlarıdır.
 
-Bu depo daha önce `adf-medyaplayer` adlı bir IPTV oynatıcı denemesini barındırıyordu. O kod UMAYVIO ile ilgili olmadığı için kaldırıldı; tamamı `arsiv/adf-medyaplayer` etiketinde ve dalında saklanıyor (bkz. [Karar 0001](docs/kararlar/0001-depo-temizligi.md)).
+Bu depo daha önce `adf-medyaplayer` adlı bir IPTV oynatıcı denemesini barındırıyordu. O kod UMAYVIO ile ilgili olmadığı için kaldırıldı; tam yedeği proje dosyalarında bir git bundle olarak saklanıyor (bkz. [Karar 0001](docs/kararlar/0001-depo-temizligi.md)).

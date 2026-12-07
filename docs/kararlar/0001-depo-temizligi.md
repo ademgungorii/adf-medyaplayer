@@ -1,7 +1,7 @@
 # 0001 – Depo temizliği ve UMAYVIO'ya devir
 
 - **Tarih:** 2026-12-07
-- **Durum:** Önerildi (Adem'in onayını bekliyor)
+- **Durum:** Onaylandı (Adem, 2026-12-07)
 
 ## Bağlam
 
@@ -14,9 +14,9 @@ Depo, `adf-medyaplayer` adıyla Eylül 2025'te oluşturulmuş küçük bir Andro
 
 ## Karar
 
-1. Eski kodun tamamı `arsiv/adf-medyaplayer` etiketi ve dalında saklanır; geçmiş silinmez.
-2. `main` dalı temizlenir; yerine UMAYVIO README'si ve karar kayıtları gelir.
-3. Depo `umayvio` olarak yeniden adlandırılır (GitHub eski adresten otomatik yönlendirme yapar).
+1. Silmeden önce tüm geçmişin tam yedeği alınır: `yedek/adf-medyaplayer-tam-yedek-2026-12-07.bundle` (proje dosyaları; 36 commit, son commit `9586d19`). Geri yüklemek için: `git clone adf-medyaplayer-tam-yedek-2026-12-07.bundle -b main`.
+2. `main` dalındaki tüm eski içerik silinir; yerine UMAYVIO README'si, `.gitignore` ve karar kayıtları gelir. Git geçmişi korunur.
+3. Depo `umayvio` olarak yeniden adlandırılır (GitHub eski adresten otomatik yönlendirme yapar) ve gizli (private) yapılır.
 
 ## Sonuç
 
