@@ -1,0 +1,24 @@
+# İşletim sistemi / düzenleyici
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
+.vs/
+
+# Derleme çıktıları
+build/
+.gradle/
+local.properties
+*.apk
+*.aab
+bin/
+obj/
+
+# Gizli bilgiler: asla depoya girmez
+.env
+.env.*
+*.keystore
+*.jks
+google-services.json
+GoogleService-Info.plist
